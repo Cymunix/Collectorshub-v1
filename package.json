@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1"
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^5.0.4",
@@ -17,10 +18,12 @@
     "vite": "^7.1.12"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.37.3",
     "@tailwindcss/postcss": "^4.2.4",
     "autoprefixer": "^10.5.0",
     "playwright": "^1.59.1",
     "postcss": "^8.5.14",
-    "tailwindcss": "^4.2.4"
+    "tailwindcss": "^4.2.4",
+    "wrangler": "^4.93.1"
   }
 }
